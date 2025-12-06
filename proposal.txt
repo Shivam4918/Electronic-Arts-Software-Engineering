@@ -1,0 +1,19 @@
+Title: Dynamic Play-Calling Strategy Mode
+
+Overview
+
+College Football already provides players with a robust in-game playbook, but most players rely on the same handful of plays repeatedly. The Dynamic Play-Calling Strategy Mode introduces an interactive feature that teaches players how to read defenses, adapt strategies, and make smarter real-time decisions. This mode presents short scenarios that challenge players to select the best play based on defensive formations, time constraints, and field position.
+
+Value Statement
+
+Adding this feature will help players deepen their understanding of football strategy, increasing engagement for both casual and competitive players. It provides useful decision-making practice that complements gameplay on the field, leading to more rewarding and realistic matches. Additionally, this feature gives new players a safe space to learn football strategy without the pressure of live gameplay, while experienced players can test their tactical instincts to earn more XP and improve team ratings.
+
+Solution
+
+The mode appears as a new option under Training and Minigames. Each session includes 5 scenarios generated using existing AI-driven defensive formation logic. Before each scenario, players see the defense lined up in a specific formation (e.g., Cover 2, Blitz, Nickel, Goal-Line). They then select from a set of 4 offensive plays that would be considered optimal, acceptable, risky, or poor for that formation.
+
+After the player chooses a play, a brief animation shows the outcome using existing play simulation tools. Based on the correctness of their choice, players receive points, XP, and quick insights explaining why their play worked—or didn’t. This relies on existing playbook data, formation recognition systems, and the current XP reward functionality, keeping implementation efficient while adding strategic depth.
+
+Evaluation Statement
+
+This feature enhances player mastery and immersion by strengthening the strategy layer without introducing new gameplay mechanics. It benefits new players who struggle with complex playbooks and gives experienced players meaningful challenges. A possible concern is that some players may prefer on-field action over strategy; however, this mode is optional and designed to be fast, fun, and rewarding. Additionally, using existing animations and formation systems minimizes development overhead and avoids large technical risks.
